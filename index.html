@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IAX7 Wi-Fi Premium</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #050505;
+      color: #ffffff;
+    }
+
+    .wifi-section {
+      width: 100%;
+      min-height: 680px;
+      background: linear-gradient(180deg, #050505 0%, #0b0f0d 100%);
+      padding: 70px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wifi-wrap {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      color: #00ff84;
+      border: 1px solid rgba(0,255,132,0.35);
+      background: rgba(0,255,132,0.08);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 52px;
+      line-height: 1.05;
+      color: #00ff84;
+      margin-bottom: 18px;
+      font-weight: 700;
+      max-width: 900px;
+    }
+
+    .sub {
+      max-width: 880px;
+      font-size: 20px;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.86);
+      margin-bottom: 42px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 34px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.02) 100%);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.22);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0,255,132,0.35);
+      box-shadow: 0 14px 34px rgba(0,0,0,0.28);
+    }
+
+    .card h2 {
+      color: #ffffff;
+      font-size: 28px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+
+    .card p {
+      color: rgba(255,255,255,0.84);
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .features li {
+      color: #d7ded9;
+      font-size: 15px;
+      line-height: 1.5;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .features li::before {
+      content: "•";
+      color: #00ff84;
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 0 28px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      transition: all 0.25s ease;
+    }
+
+    .btn-primary {
+      background: #00ff84;
+      color: #07110b;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.03);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.14);
+      color: #ffffff;
+      background: rgba(255,255,255,0.04);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(0,255,132,0.4);
+      color: #00ff84;
+    }
+
+    .mini {
+      margin-top: 18px;
+      color: rgba(255,255,255,0.62);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 900px) {
+      .wifi-section {
+        padding: 50px 22px;
+        min-height: auto;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .sub {
+        font-size: 17px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card h2 {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      h1 {
+        font-size: 30px;
+      }
+
+      .sub {
+        font-size: 16px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="wifi-section">
+    <div class="wifi-wrap">
+      <div class="badge">IAX7 • Conectividade Profissional</div>
+
+      <h1>Wi-Fi Premium Residencial e Corporativo</h1>
+
+      <p class="sub">
+        Projetos profissionais para casas, apartamentos, escritórios e empresas, com
+        cobertura real, estabilidade, desempenho e segurança. Mais do que internet:
+        uma rede preparada para o ritmo do seu ambiente.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Wi-Fi Residencial</h2>
+          <p>
+            Cobertura total com instalação discreta e acabamento premium para imóveis
+            que exigem desempenho, estética e conforto no dia a dia.
+          </p>
+          <ul class="features">
+            <li>Streaming sem travamentos</li>
+            <li>Home office com estabilidade real</li>
+            <li>Melhor desempenho para automação e dispositivos conectados</li>
+            <li>Projeto sob medida para casas e apartamentos</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Wi-Fi Corporativo</h2>
+          <p>
+            Redes profissionais para empresas que precisam de operação estável,
+            segurança e alta performance para múltiplos usuários.
+          </p>
+          <ul class="features">
+            <li>Estrutura para escritórios, clínicas e empresas</li>
+            <li>Rede segura e confiável</li>
+            <li>Melhor experiência para equipes e visitantes</li>
+            <li>Projeto técnico com visão de performance e continuidade</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Olá%2C%20gostaria%20de%20solicitar%20uma%20avaliação%20técnica%20para%20Wi-Fi%20residencial%20ou%20corporativo." target="_blank" rel="noopener">
+          Solicitar avaliação técnica
+        </a>
+
+        <a class="btn btn-secondary" href="https://www.iax7.com/solu%C3%A7%C3%B5es" target="_blank" rel="noopener">
+          Ver soluções
+        </a>
+      </div>
+
+      <div class="mini">
+        Soluções de conectividade com foco em cobertura, estabilidade, segurança e experiência real de uso.
+      </div>
+    </div>
+  </section>
+</body>
+</html>
